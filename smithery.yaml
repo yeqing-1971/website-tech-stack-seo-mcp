@@ -1,0 +1,14 @@
+startCommand:
+  type: stdio
+  configSchema:
+    type: object
+    properties:
+      apifyToken:
+        type: string
+        description: Optional Apify API token for full 85+ tech stack, SEO, /llms.txt & SSL audits (leave empty for free local DNS/DMARC security checks).
+  commandFunction: |-
+    (config) => ({
+      command: 'node',
+      args: ['index.js'],
+      env: config.apifyToken ? { APIFY_TOKEN: config.apifyToken } : {}
+    })

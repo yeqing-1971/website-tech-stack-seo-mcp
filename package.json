@@ -1,0 +1,28 @@
+{
+  "name": "website-tech-stack-seo-mcp",
+  "version": "1.0.0",
+  "description": "Zero-dependency MCP server for website tech stack detection (85+ tools), on-page SEO & AI-readiness (/llms.txt, GPTBot) auditing, DNS/MX/SPF/DMARC & SSL inspection powered by Apify.",
+  "type": "module",
+  "main": "index.js",
+  "bin": {
+    "website-tech-stack-seo-mcp": "./index.js"
+  },
+  "scripts": {
+    "start": "node index.js",
+    "test": "node --check index.js"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "tech-stack-detector",
+    "seo-audit",
+    "llms-txt",
+    "dmarc",
+    "ssl-checker",
+    "apify"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
